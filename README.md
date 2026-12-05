@@ -10,6 +10,10 @@ GenVix is an open-source Python framework for programmatic 3D animation and tech
 
 **Preview:** 0.1.0a24 · Windows x64 · tested with CPython 3.13.17 · [MIT license](LICENSE)
 
+## GenVix showcase
+
+[Watch the GenVix showcase on YouTube](https://www.youtube.com/watch?v=1ENCDJKuFjk&list=PLLoNccS8p6-w), starting with *Precision in Motion*. The series shows development work. For what you can run with the public Windows prerelease, use the quickstart below.
+
 ## What you can try
 
 - Read the [example scene](examples/first-box.scene.json) to see how a scene is described in JSON.
