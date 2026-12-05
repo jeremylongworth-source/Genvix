@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "GenVix",
+  "description": "Open-source Python framework for programmatic 3D animation and technical visualization. The public technical preview documents rendering a JSON box scene to a PNG on Windows x64.",
+  "folders": [
+    "docs"
+  ],
+  "rules": [
+    "Use the versioned GitHub quickstart for the Windows PNG preview. The example scene is in the matching source archive, not the wheel.",
+    "Treat production rendering, GPU operation, video export, and other platforms or scenes as outside the scope of the documented preview."
+  ]
+}
