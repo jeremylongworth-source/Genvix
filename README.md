@@ -38,6 +38,14 @@ GenVix is an open-source Python framework for programmatic 3D animation and tech
 
 Open `examples/first-render-output/preview.png`. GenVix does not overwrite an existing preview. To run the same example again, start from a fresh extraction.
 
+## Sponsor GenVix
+
+A technical visual is more useful when your team can revise the scene, review what changed, and render it again. GenVix is building an open-source workflow around that idea, starting with scenes you can define in JSON and render from the command line.
+
+If that’s a tool you’d like to build on, become an early sponsor. Your support helps make time for the work that turns a preview into a tool people can rely on: testing on more setups, publishing practical examples, improving the docs, and maintaining the project in the open.
+
+[Become a sponsor on GitHub →](https://github.com/sponsors/jeremylongworth-source)
+
 ## Preview scope
 
 The release was checked on one Windows x64 host, with one box scene and one PNG output. It does not qualify production rendering, GPU operation, video export, other platforms or scenes, security, numerical accuracy, or PHY-004 precision-aperture behavior. Use trusted local scene files. See [NOTICE](NOTICE.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for details.
