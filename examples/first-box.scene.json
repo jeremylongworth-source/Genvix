@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1",
+  "project": {"id": "first-box", "units": "SI"},
+  "objects": [
+    {
+      "id": "starter-block",
+      "geometry": {"type": "box", "width": 0.12, "height": 0.08, "depth": 0.05}
+    }
+  ],
+  "timeline": {"duration_seconds": 1, "fps": 1},
+  "output": {"directory": "first-render-output", "format": "png"}
+}
